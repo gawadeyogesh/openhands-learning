@@ -61,6 +61,10 @@ Press **Ctrl+C** to stop Agent Canvas.
 4. Watch what the agent does, then review the changes with `git diff`.
 5. Commit and push the changes you like.
 
+## Next: use it as an RL environment
+
+See [`rl/README.md`](rl/README.md). It runs the agent on tasks, scores each attempt with hidden tests, and saves trajectories.
+
 ## Project layout
 
 ```
